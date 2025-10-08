@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Kalkulus 1",
+    "deadline": "2025-10-12",
+    "importance": 1,
+    "estHours": 2,
+    "completed": true
+  },
+  {
+    "name": "Senam SKJ",
+    "deadline": "2025-10-09",
+    "importance": 5,
+    "estHours": 4,
+    "completed": false
+  },
+  {
+    "name": "Kalkulus 2",
+    "deadline": "2025-10-09",
+    "importance": 5,
+    "estHours": 4,
+    "completed": false
+  }
+]
